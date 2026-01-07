@@ -1,0 +1,6 @@
+[submodule "modules/verilog-ethernet"]
+	path = modules/verilog-ethernet
+	url = https://github.com/alexforencich/verilog-ethernet.git
+[submodule "modules/hdl"]
+	path = modules/AD_HDL_reference
+	url = https://github.com/analogdevicesinc/hdl.git
